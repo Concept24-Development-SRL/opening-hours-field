@@ -1,0 +1,27 @@
+{
+    "name": "concept24/opening-hours-field",
+    "description": "Laravel Nova custom field for Spatie Opening Hours",
+    "keywords": [
+        "laravel",
+        "nova",
+        "opening hours"
+    ],
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "spatie/opening-hours": "^2.0",
+        "laravel/nova": "^5.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Concept24\\OpeningHoursField\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Concept24\\OpeningHoursField\\FieldServiceProvider"
+            ]
+        }
+    }
+}
