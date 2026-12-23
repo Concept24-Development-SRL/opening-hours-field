@@ -1,11 +1,18 @@
-# Nova Opening Hours Field
-
-[![Latest Stable Version](https://poser.pugx.org/sadekd/nova-opening-hours-field/v)](https://packagist.org/packages/sadekd/nova-opening-hours-field)
-[![Total Downloads](https://poser.pugx.org/sadekd/nova-opening-hours-field/downloads)](https://packagist.org/packages/sadekd/nova-opening-hours-field)
-[![License](https://poser.pugx.org/sadekd/nova-opening-hours-field/license)](https://packagist.org/packages/sadekd/nova-opening-hours-field)
-[![PHP Version Require](https://poser.pugx.org/sadekd/nova-opening-hours-field/require/php)](https://packagist.org/packages/sadekd/nova-opening-hours-field)
+# Opening Hours Field
 
 [Laravel](https://laravel.com) [Nova](https://nova.laravel.com) custom field for [Spatie Opening Hours](https://github.com/spatie/opening-hours)
+
+Fork of [sadekd/nova-opening-hours-field](https://github.com/sadekd/nova-opening-hours-field), with the namespace `Concept24\OpeningHoursField`.
+
+## Requirements
+
+| | Versions |
+|---|---|
+| PHP | 8.2 or newer |
+| Laravel Nova | 5 |
+| spatie/opening-hours | 2 |
+
+## Screenshots
 
 ### Index
 
@@ -24,7 +31,7 @@
 You can install the package in to a [Laravel](https://laravel.com) app that uses [Nova](https://nova.laravel.com) via composer:
 
 ```bash
-composer require sadekd/nova-opening-hours-field
+composer require concept24/opening-hours-field
 ```
 
 ## Usage
@@ -46,7 +53,9 @@ protected $casts = [
 Nova Resource
 
 ```php
-NovaOpeningHoursField::make(__('Opening Hours'), 'opening_hours'),
+use Concept24\OpeningHoursField\OpeningHoursField;
+
+OpeningHoursField::make(__('Opening Hours'), 'opening_hours'),
 // ->allowExceptions(FALSE)    // TRUE by default
 // ->allowOverflowMidnight(TRUE)  // FALSE by default
 // ->useTextInputs(TRUE)  // FALSE by default
@@ -59,13 +68,11 @@ NovaOpeningHoursField::make(__('Opening Hours'), 'opening_hours'),
 - Browser time input does not support 24:00
 - Browser date input does not support recurring format
 
-## TODO
+## Versions
 
-- [x] Explode interval input => time fields
-- [x] Validation
-- [x] Localization
-- [x] Exceptions
-- [ ] Tests
+| Version | Changes |
+|---|---|
+| 1.0.0 | First version published under `concept24` |
 
 ## License
 
